@@ -1,1 +1,0 @@
-/home/joernih/.agents/AGENTS.md
