@@ -2,10 +2,9 @@
 name: critic-markup
 description: >
   Review, proofread and revise Markdown and Quarto
-  documents using CriticMarkup to track proposed
-  editorial changes without losing the original text.
+  documents using CriticMarkup syntax.
 ---
 
-# Critic Markdown
+# Rules
 
-This filter adds processing of critic markdown syntax. Below are examples of usage.
+- Apply the convention in  `syntax.qmd`
